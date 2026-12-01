@@ -52,8 +52,15 @@ const exercises = {
     "Binary_Search",
     "Variable_Length_Quantity",
     "Alphametics",
+    "Connect",
   ],
-  hard: ["Forth", "Circular_Buffer", "Simple_Linked_List", "Word_Search","test"],
+  hard: [
+    "Forth",
+    "Circular_Buffer",
+    "Simple_Linked_List",
+    "Word_Search",
+    "test",
+  ],
 };
 
 const levelTitle = { easy: "Easy 🟢", mid: "Medium 🟡", hard: "Hard 🔴" };
