@@ -59,6 +59,7 @@ const exercises = {
     "Circular_Buffer",
     "Simple_Linked_List",
     "Word_Search",
+    "Bowling",
     "test",
   ],
 };
