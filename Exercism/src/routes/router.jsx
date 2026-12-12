@@ -49,11 +49,17 @@ import Circular_Buffer from "../Exercises/exercise-solved-Circular-Buffer-hard-l
 import Simple_Linked_List from "../Exercises/exercise-Simple-Linked-List-hard-lvl/Simple-Linked-List.jsx";
 import Word_Search from "../Exercises/exercise-Word Search-hard-lvl/Word-Search.jsx";
 import Variable_Length_Quantity from "../Exercises/exercise-Variable-Length-Quantity-mid-lvl/Variable-Length-Quantity.jsx";
-import Tow_Bucket from "../Exercises/exercise-Alphametics-mid-lvl/Alphametics.jsx";
 import Alphametics from "../Exercises/exercise-Alphametics-mid-lvl/Alphametics.jsx";
+import Connect from "../Exercises/exercise-Connect-mid-lvl/Connect.jsx";
+import Bowling from "../Exercises/exercise-Bowling-hard-lvl/Bowling.jsx";
+import Strain from "../Exercises/exercise-Strain-mid-lvl/Strain.jsx";
+import FlattenArray from "../Exercises/exercise-Flatten-Array-mid-lvl/Flatten-Array.jsx";
+import NthPrime from "../Exercises/exercise-Nth-Prime-mid-lvl/NthPrime.jsx";
+
 import Test from "../test.jsx";
 
 import { createBrowserRouter } from "react-router-dom";
+import Rotational_Cipher from "../Exercises/exercise-Rotational-Cipher-mid-lvl/Rotational_Cipher.jsx";
 
 let routs = createBrowserRouter([
   {
@@ -266,6 +272,30 @@ let routs = createBrowserRouter([
       {
         path: "Alphametics",
         element: <Alphametics></Alphametics>,
+      },
+      {
+        path: "Connect",
+        element: <Connect></Connect>,
+      },
+      {
+        path: "Bowling",
+        element: <Bowling></Bowling>,
+      },
+      {
+        path: "Strain",
+        element: <Strain></Strain>,
+      },
+      {
+        path: "FlattenArray",
+        element: <FlattenArray></FlattenArray>,
+      },
+      {
+        path: "NthPrime",
+        element: <NthPrime></NthPrime>,
+      },
+      {
+        path: "Rotational_Cipher",
+        element: <Rotational_Cipher></Rotational_Cipher>,
       },
       {
         path: "test",
