@@ -17,6 +17,7 @@ const exercises = {
     "Phone_Number",
     "Series",
     "Transpose",
+    "DiffieHellman",
   ],
   mid: [
     "Camicia",
@@ -53,6 +54,10 @@ const exercises = {
     "Variable_Length_Quantity",
     "Alphametics",
     "Connect",
+    "Strain",
+    "FlattenArray",
+    "NthPrime",
+    "Rotational_Cipher",
   ],
   hard: [
     "Forth",
