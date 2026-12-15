@@ -33,12 +33,12 @@ const DiffieHellman = () => {
       else return this.getPrivateKey(maxNumber);
     }
   }
-  
+
   const show = new Diffiehellman(11, 13);
 
   return (
     <div
-      onClick={() => console.log(Diffiehellman.getPrivateKey(12))}
+      onClick={() => console.log(show.getPrivateKey(12))}
       style={{
         width: "100%",
         height: "100vh",

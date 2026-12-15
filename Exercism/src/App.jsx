@@ -58,6 +58,7 @@ const exercises = {
     "FlattenArray",
     "NthPrime",
     "Rotational_Cipher",
+    "AffineCipher",
   ],
   hard: [
     "Forth",
