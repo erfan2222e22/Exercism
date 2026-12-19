@@ -59,6 +59,7 @@ const exercises = {
     "NthPrime",
     "Rotational_Cipher",
     "AffineCipher",
+    "AtbashCipher",
   ],
   hard: [
     "Forth",
@@ -66,6 +67,7 @@ const exercises = {
     "Simple_Linked_List",
     "Word_Search",
     "Bowling",
+    "CryptoSquare",
     "test",
   ],
 };
