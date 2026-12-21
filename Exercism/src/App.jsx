@@ -60,6 +60,8 @@ const exercises = {
     "Rotational_Cipher",
     "AffineCipher",
     "AtbashCipher",
+    "RobotSimulator",
+    "KindergartenGarden",
   ],
   hard: [
     "Forth",
