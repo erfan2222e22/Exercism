@@ -18,6 +18,11 @@ const exercises = {
     "Series",
     "Transpose",
     "DiffieHellman",
+    "ProteinTranslation",
+    "ArmstrongNumbers",
+    "DDCharacter",
+    "RunLengthEncoding",
+    "Darts",
   ],
   mid: [
     "Camicia",
@@ -62,6 +67,10 @@ const exercises = {
     "AtbashCipher",
     "RobotSimulator",
     "KindergartenGarden",
+    "SumOfMultiples",
+    "SquareRoot",
+    "AllYourBase",
+    "FlowerField",
   ],
   hard: [
     "Forth",
@@ -70,6 +79,7 @@ const exercises = {
     "Word_Search",
     "Bowling",
     "CryptoSquare",
+    "Change",
     "test",
   ],
 };
