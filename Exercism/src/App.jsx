@@ -71,6 +71,7 @@ const exercises = {
     "SquareRoot",
     "AllYourBase",
     "FlowerField",
+    "QueenAttack",
   ],
   hard: [
     "Forth",
